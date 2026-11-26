@@ -22,7 +22,7 @@ export default function RootLayout() {
       <nav className="nav">
         <div className="nav-header">
           <NavLink to="/" className="nav-brand" onClick={closeMenu}>
-            StartupHub
+            Modula
           </NavLink>
 
           <span className={`status-pill ${isOnline ? 'online' : 'offline'}`}>

@@ -50,11 +50,9 @@ registerRoute(
   })
 );
 
-// 3. Стратегия Network-First: публичное API (кроме Firebase/авторизации)
 registerRoute(
   ({ url, request }) => {
     if (request.method !== 'GET') return false;
-    // Не кэшируем Firebase Auth, токены и приватные запросы
     if (
       url.hostname.includes('firebase') ||
       url.hostname.includes('googleapis.com') ||

@@ -16,7 +16,7 @@ export default defineConfig({
         globPatterns: ['**/*.{js,css,html,ico,png,svg,woff2}'],
       },
       manifest: {
-        name: 'StartupHub PWA',
+        name: 'Modula PWA',
         short_name: 'StartupHub',
         start_url: './',
         scope: './',

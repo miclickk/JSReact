@@ -52,7 +52,7 @@ export default function Signup() {
         </div>
       </div>
       <div className="login-right">
-        <h1 style={{ fontSize: '3.5rem', margin: '0 0 1rem 0' }}>StartupHub</h1>
+        <h1 style={{ fontSize: '3.5rem', margin: '0 0 1rem 0' }}>Modula</h1>
         <p style={{ fontSize: '1.2rem', opacity: 0.9, maxWidth: '400px', lineHeight: '1.6' }}>Начните работу с платформой прямо сейчас.</p>
       </div>
     </div>

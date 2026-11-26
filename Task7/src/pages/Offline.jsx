@@ -13,7 +13,7 @@ export default function Offline() {
 
   return (
     <div className="card" style={{ maxWidth: '480px', margin: '2rem auto', textAlign: 'center' }}>
-      <h2 style={{ color: 'var(--primary-hover)' }}>Вы сейчас офлайн</h2>
+      <h2 style={{ color: 'var(--primary-hover)' }}>Вы сейчас оффлайн</h2>
       <p style={{ color: 'var(--text-muted)', marginBottom: '1.5rem' }}>
         Нет соединения с интернетом. Ранее открытые страницы и кэшированные данные остаются доступны.
       </p>
