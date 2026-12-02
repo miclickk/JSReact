@@ -62,7 +62,7 @@ export default function Login() {
       </div>
       <div className="login-right">
         <h1 style={{ fontSize: '3.5rem', margin: '0 0 1rem 0' }}>PartGrid</h1>
-        <p style={{ fontSize: '1.2rem', opacity: 0.9, maxWidth: '400px', lineHeight: '1.6' }}>Единая платформа для управления задачами, проектами и командой.</p>
+        <p style={{ fontSize: '1.2rem', opacity: 0.9, maxWidth: '400px', lineHeight: '1.6' }}>Единая платформа для управления заказами, запчастями и командой СТО.</p>
       </div>
     </div>
   );
