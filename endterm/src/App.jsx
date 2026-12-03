@@ -72,7 +72,14 @@ export default function App() {
                 <Route path="about" element={<About />} />
                 <Route path="items" element={<ItemsList />} />
                 <Route path="items/:k" element={<ItemDetails />} />
-                <Route path="dashboard" element={<Dashboard />} />
+                <Route
+                    path="Dashboard"
+                    element={
+                      <ProtectedRoute>
+                        <Dashboard />
+                      </ProtectedRoute>
+                    }
+                />
                 <Route
                     path="garage"
                     element={

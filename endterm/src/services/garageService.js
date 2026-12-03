@@ -2,20 +2,6 @@ import { delay, readStorage, writeStorage } from './apiUtils';
 
 const GARAGE_STORAGE_KEY = 'partgrid_garage_v1';
 
-/**
- * @typedef {Object} Vehicle
- * @property {number} id
- * @property {string} make - Марка (совпадает с CAR_MODELS)
- * @property {string} model - Модель (совпадает с CAR_MODELS)
- * @property {number} year - Год выпуска
- * @property {number} mileage - Пробег в км
- * @property {string} plate - Госномер / VIN
- * @property {number} budget - Лимит бюджета на ТО ($)
- * @property {number} spent - Уже потрачено ($)
- * @property {'active'|'service'|'repair'} status
- * @property {string} notes
- */
-
 const INITIAL_VEHICLES = [
     {
         id: 1,

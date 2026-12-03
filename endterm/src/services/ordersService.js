@@ -35,9 +35,6 @@ function persistOrders() {
     writeStorage(ORDERS_STORAGE_KEY, ordersDb);
 }
 
-/**
- * Проверка совместимости запчасти и автомобиля.
- */
 export function checkCompatibility(part, vehicle) {
     if (!part || !vehicle) {
         return { compatible: false, reason: 'Выберите автомобиль и запчасть' };
@@ -62,10 +59,6 @@ export async function getOrders(signal) {
     return ensureOrdersDb().map((o) => ({ ...o }));
 }
 
-/**
- * Бизнес-операция: назначить/установить запчасть на автомобиль из гаража.
- * Меняет сразу 3 ресурса: parts (stock), garage (spent + mileage), orders (новая запись).
- */
 export async function installPartOnVehicleApi({ vehicleId, partId, quantity = 1, mileage }) {
     await delay(180);
 
@@ -120,9 +113,6 @@ export async function installPartOnVehicleApi({ vehicleId, partId, quantity = 1,
     return { order, updatedPart, updatedVehicle };
 }
 
-/**
- * Возврат запчасти на склад: восстанавливает stock и возвращает бюджет машине.
- */
 export async function returnOrderApi(orderId) {
     await delay(160);
     const db = ensureOrdersDb();
