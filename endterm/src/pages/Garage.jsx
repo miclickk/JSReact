@@ -145,7 +145,6 @@ export default function Garage() {
             setShowVehicleForm(false);
             setEditingVehicleId(null);
         } catch {
-            // feedback уже показан хуком
         }
     };
 
@@ -198,7 +197,6 @@ export default function Garage() {
                 </button>
             </header>
 
-            {/* Уведомление об успехе/ошибке */}
             {feedback && (
                 <div className={`toast-banner ${feedback.type === 'success' ? 'is-success' : 'is-error'}`}>
                     <span>{feedback.text}</span>
@@ -206,7 +204,6 @@ export default function Garage() {
                 </div>
             )}
 
-            {/* Сводка по гаражу */}
             <section className="dash-kpi-grid">
                 <div className="kpi-card kpi-card-dark">
                     <div className="kpi-head">
@@ -360,9 +357,7 @@ export default function Garage() {
                 </form>
             )}
 
-            {/* Основная сетка: Карточки авто + Бизнес-операция установки */}
             <div className="garage-main-grid">
-                {/* Левая колонка: Список автомобилей */}
                 <section>
                     <div className="section-head">
                         <div>

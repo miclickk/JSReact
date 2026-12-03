@@ -12,7 +12,6 @@ export default function About() {
   const vehicles = useSelector(selectVehicles);
   const orders = useSelector(selectOrders);
 
-  // Живая демонстрация data-fetching хука useFetch (loading / error / data / refetch + AbortSignal)
   const {
     data: apiProbe,
     loading: probeLoading,

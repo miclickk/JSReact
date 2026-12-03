@@ -150,7 +150,6 @@ export default function Dashboard() {
 
   return (
       <div className="dash-page">
-        {/* Шапка и интерактивные фильтры */}
         <header className="dash-header">
           <div>
             <div className="catalog-title-row">
@@ -227,7 +226,6 @@ export default function Dashboard() {
             </div>
         )}
 
-        {/* 4 главные KPI-метрики */}
         <section className="dash-kpi-grid">
           <div className="kpi-card kpi-card-dark">
             <div className="kpi-head">
@@ -278,11 +276,8 @@ export default function Dashboard() {
           </div>
         </section>
 
-        {/* Средняя аналитическая сетка */}
         <section className="dash-main-grid">
-          {/* Левая колонка */}
           <div className="dash-col">
-            {/* Срез 1: 6 категорий (кликабельный фильтр) */}
             <div className="card">
               <div className="profile-card-head">
                 <div>

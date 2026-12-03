@@ -23,10 +23,6 @@ import {
 } from '../store/dashboardSlice';
 import { checkCompatibility } from '../services/ordersService';
 
-/**
- * Бизнес-логика работы с гаражом и заказ-нарядами:
- * подбор совместимых деталей, проверка бюджета, установка и возврат на склад.
- */
 export function useGarageWorkflow() {
     const dispatch = useDispatch();
     const [feedback, setFeedback] = useState(null); // { type: 'success' | 'error', text: string }

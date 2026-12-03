@@ -96,7 +96,6 @@ export default function ItemDetails() {
       setIsEditing(false);
       dispatch(fetchDashboardStats({ force: true }));
     } catch {
-      // ошибка в mutationError
     }
   };
 
@@ -106,7 +105,6 @@ export default function ItemDetails() {
       dispatch(fetchDashboardStats({ force: true }));
       navigate('/items');
     } catch {
-      // ошибка в mutationError
     }
   };
 
@@ -174,7 +172,6 @@ export default function ItemDetails() {
         {mutationError && <div className="toast-banner is-error">{mutationError}</div>}
 
         <div className="details-layout">
-          {/* Левая колонка: карточка товара */}
           <section className="card details-main-card">
             <div className={`details-hero ${isUniversal ? 'is-universal' : 'is-specific'}`}>
               <div className="artwork-icon-ring" style={{ width: 92, height: 92 }}>
@@ -214,7 +211,6 @@ export default function ItemDetails() {
               </div>
             </div>
 
-            {/* 10 характеристик */}
             <div className="specs-grid">
               <div className="spec-cell">
                 <span>Артикул (SKU)</span>
@@ -254,7 +250,6 @@ export default function ItemDetails() {
               </div>
             </div>
 
-            {/* Редактирование склада */}
             {isEditing && (
                 <form onSubmit={handleUpdate} className="inline-edit-box">
                   <h4>Корректировка цены и остатка</h4>
@@ -304,7 +299,6 @@ export default function ItemDetails() {
             </div>
           </section>
 
-          {/* Правая колонка: Бизнес-операция установки на авто из гаража */}
           <aside className="card details-install-card">
             <h3 style={{ marginBottom: '0.25rem' }}>Установить на авто</h3>
             <p className="section-sub" style={{ marginBottom: '1.25rem' }}>

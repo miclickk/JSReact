@@ -42,7 +42,6 @@ export function useFetch(asyncFn, deps = [], { immediate = true } = {}) {
         return () => {
             abortRef.current?.abort();
         };
-        // eslint-disable-next-line react-hooks/exhaustive-deps
     }, [execute, immediate, ...deps]);
 
     return { data, loading, error, refetch: execute };

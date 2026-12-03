@@ -22,7 +22,6 @@ export default function ItemsList() {
 
   const meta = useMemo(() => getCatalogFiltersMeta(), []);
 
-  // Все параметры из URL
   const q = searchParams.get('q') || '';
   const fitmentType = searchParams.get('fitmentType') || '';
   const category = searchParams.get('category') || '';
@@ -99,7 +98,6 @@ export default function ItemsList() {
     setSearchInput(q);
   }, [q]);
 
-  // Debounce -> URL (без дублирования при неизменном значении)
   useEffect(() => {
     setSearchParams(
         (prev) => {
@@ -118,7 +116,6 @@ export default function ItemsList() {
     );
   }, [debouncedSearch, setSearchParams]);
 
-  // Запрос к API при изменении URL-параметров с отменой устаревших запросов
   useEffect(() => {
     const promise = dispatch(
         fetchItems({
